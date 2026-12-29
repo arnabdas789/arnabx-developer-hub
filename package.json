@@ -1,0 +1,28 @@
+{
+  "name": "arnabx-developer-hub",
+  "version": "1.0.0",
+  "description": "Community-driven open-source directory of developer tools, AI platforms, APIs, automation and security resources.",
+  "scripts": {
+    "validate": "node scripts/validate-resources.js",
+    "validate:links": "node scripts/validate-links.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "arnabx",
+    "developer-tools",
+    "open-source",
+    "ai-tools",
+    "developer-resources",
+    "community"
+  ],
+  "type": "commonjs",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "author": "Arnab Das",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

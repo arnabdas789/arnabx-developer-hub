@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ollama",
+    "url": "https://ollama.com",
+    "description": "Run open-source language models locally.",
+    "category": "AI Tools"
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co",
+    "description": "Explore open-source AI models and datasets.",
+    "category": "AI Tools"
+  },
+  {
+    "name": "Ollama GitHub",
+    "url": "https://github.com/ollama/ollama",
+    "description": "Open-source repository for Ollama.",
+    "category": "AI Tools"
+  },
+  {
+    "name": "Open WebUI",
+    "url": "https://github.com/open-webui/open-webui",
+    "description": "Self-hosted interface for AI models.",
+    "category": "AI Tools"
+  }
+]
