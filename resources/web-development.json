@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "Vite",
+    "url": "https://vite.dev",
+    "description": "Fast frontend build tool and development server.",
+    "category": "Web Development"
+  },
+  {
+    "name": "Astro",
+    "url": "https://astro.build",
+    "description": "Framework for fast content-focused websites.",
+    "category": "Web Development"
+  },
+  {
+    "name": "Next.js",
+    "url": "https://nextjs.org",
+    "description": "React framework for full-stack applications.",
+    "category": "Web Development"
+  },
+  {
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "description": "Documentation for web technologies.",
+    "category": "Web Development"
+  }
+]

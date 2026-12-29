@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "Postman",
+    "url": "https://www.postman.com",
+    "description": "Design, test, document, and collaborate on APIs.",
+    "category": "API Tools"
+  },
+  {
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "description": "Open-source API development and testing platform.",
+    "category": "API Tools"
+  },
+  {
+    "name": "Swagger Editor",
+    "url": "https://editor.swagger.io",
+    "description": "Create and edit OpenAPI specifications.",
+    "category": "API Tools"
+  },
+  {
+    "name": "Insomnia",
+    "url": "https://insomnia.rest",
+    "description": "API client for designing and testing APIs.",
+    "category": "API Tools"
+  }
+]

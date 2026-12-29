@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "OWASP ZAP",
+    "url": "https://www.zaproxy.org",
+    "description": "Open-source web application security testing toolkit.",
+    "category": "Security"
+  },
+  {
+    "name": "Semgrep",
+    "url": "https://semgrep.dev",
+    "description": "Static analysis for security and code quality.",
+    "category": "Security"
+  },
+  {
+    "name": "Trivy",
+    "url": "https://trivy.dev",
+    "description": "Scanner for vulnerabilities and misconfigurations.",
+    "category": "Security"
+  },
+  {
+    "name": "Snyk",
+    "url": "https://snyk.io",
+    "description": "Find vulnerabilities in code and dependencies.",
+    "category": "Security"
+  }
+]

@@ -2,19 +2,23 @@
 
 A community-driven open-source directory of useful developer resources.
 
-Discover and contribute AI tools, API platforms, automation utilities, security resources, and web development tools.
+Discover and contribute tools for AI, APIs, automation, security, and web development.
 
-## Categories
+## Resource Categories
 
-- AI Tools: `resources/ai-tools.json`
-- API Tools: `resources/api-tools.json`
-- Automation: `resources/automation.json`
-- Security: `resources/security.json`
-- Web Development: `resources/web-development.json`
+| Category        | Database                       | Resources |
+| --------------- | ------------------------------ | --------: |
+| AI Tools        | resources/ai-tools.json        |         7 |
+| API Tools       | resources/api-tools.json       |         4 |
+| Automation      | resources/automation.json      |         4 |
+| Security        | resources/security.json        |         4 |
+| Web Development | resources/web-development.json |         4 |
 
-## Add a Resource
+**Total: 23 curated resources.**
 
-Add an object to the appropriate JSON file:
+## Resource Format
+
+Every resource uses this JSON structure:
 
     {
       "name": "Example Tool",
@@ -22,8 +26,6 @@ Add an object to the appropriate JSON file:
       "description": "A useful developer tool.",
       "category": "AI Tools"
     }
-
-Use official URLs, meaningful descriptions, valid JSON, and avoid duplicates.
 
 ## Installation
 
@@ -41,9 +43,13 @@ Use official URLs, meaningful descriptions, valid JSON, and avoid duplicates.
 
 ## Contributing
 
-Fork the repository, create a branch, add your resource, run validation, and submit a Pull Request.
+1. Fork this repository.
+2. Create a feature branch.
+3. Add a resource to the appropriate JSON database.
+4. Run the validation commands.
+5. Submit a Pull Request.
 
-Read CONTRIBUTING.md for contribution guidelines.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for complete guidelines.
 
 ## Automated Checks
 
@@ -51,4 +57,4 @@ GitHub Actions validates resource data and checks resource links on pushes and P
 
 ## License
 
-MIT License. See LICENSE.
+MIT License. See [LICENSE](LICENSE).
